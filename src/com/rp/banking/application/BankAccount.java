@@ -34,14 +34,6 @@ public class BankAccount {
 	 @Override
 	 public String toString() {
 		return "BankAccount [accountNumber=" + accountNumber + ", holderName=" + holderName + ", balance=" + balance + "]";
-	 }
-	 
-	 public void addNewAccount() {
-		 
-	 }
-	 
-	 
-	 
-	 
+	 }	 
 
 }
